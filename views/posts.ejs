@@ -1,0 +1,14 @@
+<h2>Posts</h2>
+
+<ul>
+  <% posts.forEach(post => { %>
+    <li>
+      <strong><%= post.title %></strong><br />
+      <%= post.content %><br />
+      <em>Author: <%= post.author.username %></em>
+    </li>
+  <% }) %>
+</ul>
+
+<a href="/posts/new">Add Post</a>
+<a href="/users">Users</a>

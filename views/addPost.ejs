@@ -1,0 +1,18 @@
+<h2>Add Post</h2>
+
+<form method="POST" action="/posts">
+  <input type="text" name="title" placeholder="Title" required />
+  <textarea name="content" placeholder="Content"></textarea>
+
+  <select name="author" required>
+    <% users.forEach(user => { %>
+      <option value="<%= user._id %>">
+        <%= user.username %>
+      </option>
+    <% }) %>
+  </select>
+
+  <button>Create Post</button>
+</form>
+
+<a href="/posts">View Posts</a>
